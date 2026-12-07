@@ -1,6 +1,6 @@
 ======================================================================
 LAPORAN RESMI HASIL KLASIFIKASI DATA TEST (BAB 4 SKRIPSI)
-Waktu Pengujian : 07-12-2026 14:45:16
+Waktu Pengujian : 07-12-2026 15:01:38
 Model Evaluasi  : MobileNetV2 Transfer Learning
 ======================================================================
 
