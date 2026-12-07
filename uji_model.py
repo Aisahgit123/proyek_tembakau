@@ -112,9 +112,17 @@ def evaluasi_data_test():
             input_tensor = tf.convert_to_tensor(
                 np.expand_dims(model_image, axis=0)
             )
-
-            pred_tensor = model(input_tensor, training=False)
-            probabilitas = pred_tensor.numpy()[0]
+            model_images = [
+                model_image,
+                np.flip(model_image, axis=1),
+                np.flip(model_image, axis=0),
+                np.flip(np.flip(model_image, axis=1), axis=0),
+            ]
+            pred_tensor = model(
+                tf.convert_to_tensor(np.stack(model_images)),
+                training=False,
+            )
+            probabilitas = pred_tensor.numpy().mean(axis=0)
             idx_pred = int(np.argmax(probabilitas))
             confidence_score = float(probabilitas[idx_pred]) * 100.0
 
@@ -219,10 +227,10 @@ def evaluasi_data_test():
 
     print("\n" + "=" * 70)
     print("[SUKSES] SEMUA BERKAS HASIL KLASIFIKASI LENGKAP TELAH DISIMPAN:")
-    print(f"📁 Folder Utama : {OUTPUT_DIR}")
-    print(f" 1. 🖼️  Gambar Grafik   : {os.path.basename(path_gambar)} (Heatmap biru 300 DPI)")
-    print(f" 2. 📝 Dokumen Laporan : {os.path.basename(path_txt)} (Ringkasan metrik & daftar salah)")
-    print(f" 3. 📊 Tabel Excel/CSV : {os.path.basename(path_csv)} (Rincian 30 foto & probabilitas)")
+    print(f"Folder Utama : {OUTPUT_DIR}")
+    print(f"1. Gambar Grafik : {os.path.basename(path_gambar)} (Heatmap biru 300 DPI)")
+    print(f"2. Dokumen Laporan : {os.path.basename(path_txt)} (Ringkasan metrik & daftar salah)")
+    print(f"3. Tabel Excel/CSV : {os.path.basename(path_csv)} (Rincian 30 foto & probabilitas)")
     print("=" * 70)
 
 if __name__ == "__main__":

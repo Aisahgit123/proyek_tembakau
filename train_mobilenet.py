@@ -97,7 +97,10 @@ def bangun_model_mobilenet():
         shape=(MODEL_IMAGE_SIZE, MODEL_IMAGE_SIZE, 3)
     )
     x = tf.keras.layers.RandomFlip("horizontal_and_vertical")(input_layer)
-    x = tf.keras.layers.RandomRotation(0.08)(x)
+    x = tf.keras.layers.RandomRotation(0.12)(x)
+    x = tf.keras.layers.RandomZoom(0.12)(x)
+    x = tf.keras.layers.RandomTranslation(0.08, 0.08)(x)
+    x = tf.keras.layers.RandomContrast(0.15)(x)
     x = tf.keras.applications.mobilenet_v2.preprocess_input(x)
 
     base_model = tf.keras.applications.MobileNetV2(
@@ -110,8 +113,9 @@ def bangun_model_mobilenet():
 
     x = base_model(x, training=False)
     x = tf.keras.layers.GlobalAveragePooling2D()(x)
-    x = tf.keras.layers.Dense(128, activation='relu')(x)
-    x = tf.keras.layers.Dropout(0.2)(x)
+    x = tf.keras.layers.Dense(256, activation='relu')(x)
+    x = tf.keras.layers.BatchNormalization()(x)
+    x = tf.keras.layers.Dropout(0.35)(x)
     output_layer = tf.keras.layers.Dense(3, activation='softmax')(x)
 
     model = tf.keras.Model(inputs=input_layer, outputs=output_layer)
@@ -166,8 +170,9 @@ def jalankan_pelatihan():
         x_fit,
         y_fit,
         validation_data=(x_validation, y_validation),
-        epochs=40,
+        epochs=60,
         batch_size=8,
+        class_weight={0: 1.0, 1: 1.0, 2: 1.0},
         shuffle=True,
         callbacks=callbacks,
         verbose=1
@@ -180,7 +185,7 @@ def jalankan_pelatihan():
         and "mobilenetv2" in layer.name.lower()
     )
     base_model.trainable = True
-    fine_tune_start = len(base_model.layers) - 30
+    fine_tune_start = len(base_model.layers) - 50
     for index, layer in enumerate(base_model.layers):
         layer.trainable = (
             index >= fine_tune_start
@@ -188,15 +193,15 @@ def jalankan_pelatihan():
         )
     model.compile(
         optimizer=tf.keras.optimizers.Adam(learning_rate=1e-5),
-        loss="sparse_categorical_crossentropy",
+        loss='sparse_categorical_crossentropy',
         metrics=["accuracy"],
     )
-    print("-> Fine-tuning 30 layer terakhir MobileNetV2 dengan learning rate kecil.")
+    print("-> Fine-tuning 50 layer terakhir MobileNetV2 dengan learning rate kecil.")
     history = model.fit(
         x_fit,
         y_fit,
         validation_data=(x_validation, y_validation),
-        epochs=25,
+        epochs=35,
         batch_size=8,
         shuffle=True,
         callbacks=[

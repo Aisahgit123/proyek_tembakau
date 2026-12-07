@@ -1,31 +1,31 @@
 file,kelas_asli,prediksi_model,confidence,prob_afkir,prob_siap,prob_sortir,status
-WhatsApp Image 2026-10-04 at 13.08.06.jpeg,Afkir Total (Grade C),Afkir Total (Grade C),93.88,93.88,0.23,5.9,BENAR
-WhatsApp Image 2026-10-04 at 13.08.07.jpeg,Afkir Total (Grade C),Afkir Total (Grade C),91.25,91.25,0.4,8.35,BENAR
-WhatsApp Image 2026-10-04 at 13.08.09.jpeg,Afkir Total (Grade C),Sortir Parsial (Grade B),54.29,45.36,0.35,54.29,SALAH
-WhatsApp Image 2026-10-04 at 13.08.10.jpeg,Afkir Total (Grade C),Afkir Total (Grade C),80.96,80.96,0.67,18.36,BENAR
-WhatsApp Image 2026-10-04 at 13.08.11 - Copy.jpeg,Afkir Total (Grade C),Afkir Total (Grade C),48.98,48.98,15.08,35.94,BENAR
-WhatsApp Image 2026-10-04 at 13.08.12.jpeg,Afkir Total (Grade C),Afkir Total (Grade C),77.49,77.49,2.49,20.03,BENAR
-WhatsApp Image 2026-10-04 at 13.08.30.jpeg,Afkir Total (Grade C),Afkir Total (Grade C),54.31,54.31,3.12,42.58,BENAR
-WhatsApp Image 2026-10-04 at 13.08.34.jpeg,Afkir Total (Grade C),Sortir Parsial (Grade B),52.49,47.16,0.36,52.49,SALAH
-WhatsApp Image 2026-10-04 at 13.09.33 (1).jpeg,Afkir Total (Grade C),Afkir Total (Grade C),99.05,99.05,0.05,0.91,BENAR
-WhatsApp Image 2026-10-04 at 13.09.33.jpeg,Afkir Total (Grade C),Afkir Total (Grade C),96.77,96.77,1.09,2.14,BENAR
-WhatsApp Image 2026-10-04 at 13.06.27.jpeg,Siap Rajang (Grade A),Sortir Parsial (Grade B),52.97,3.05,43.98,52.97,SALAH
-WhatsApp Image 2026-10-04 at 13.06.28.jpeg,Siap Rajang (Grade A),Sortir Parsial (Grade B),49.58,6.01,44.41,49.58,SALAH
-WhatsApp Image 2026-10-04 at 13.06.30.jpeg,Siap Rajang (Grade A),Siap Rajang (Grade A),93.14,3.92,93.14,2.93,BENAR
-WhatsApp Image 2026-10-04 at 13.06.31.jpeg,Siap Rajang (Grade A),Siap Rajang (Grade A),53.43,1.59,53.43,44.99,BENAR
-WhatsApp Image 2026-10-04 at 13.06.34 (1).jpeg,Siap Rajang (Grade A),Sortir Parsial (Grade B),81.72,6.41,11.87,81.72,SALAH
-WhatsApp Image 2026-10-04 at 13.06.34.jpeg,Siap Rajang (Grade A),Siap Rajang (Grade A),86.39,0.85,86.39,12.77,BENAR
-WhatsApp Image 2026-10-04 at 13.06.35 (1).jpeg,Siap Rajang (Grade A),Siap Rajang (Grade A),54.69,2.92,54.69,42.39,BENAR
-WhatsApp Image 2026-10-04 at 13.06.35.jpeg,Siap Rajang (Grade A),Siap Rajang (Grade A),72.71,0.93,72.71,26.36,BENAR
-WhatsApp Image 2026-10-04 at 13.06.36.jpeg,Siap Rajang (Grade A),Siap Rajang (Grade A),89.61,5.97,89.61,4.42,BENAR
-WhatsApp Image 2026-10-04 at 13.07.31.jpeg,Siap Rajang (Grade A),Siap Rajang (Grade A),47.56,6.2,47.56,46.24,BENAR
-WhatsApp Image 2026-10-04 at 13.05.17 (1).jpeg,Sortir Parsial (Grade B),Sortir Parsial (Grade B),80.36,10.96,8.68,80.36,BENAR
-WhatsApp Image 2026-10-04 at 13.05.17.jpeg,Sortir Parsial (Grade B),Sortir Parsial (Grade B),87.07,12.18,0.75,87.07,BENAR
-WhatsApp Image 2026-10-04 at 13.05.19 (1).jpeg,Sortir Parsial (Grade B),Afkir Total (Grade C),99.69,99.69,0.02,0.29,SALAH
-WhatsApp Image 2026-10-04 at 13.05.19 (2).jpeg,Sortir Parsial (Grade B),Sortir Parsial (Grade B),50.39,49.2,0.42,50.39,BENAR
-WhatsApp Image 2026-10-04 at 13.05.19.jpeg,Sortir Parsial (Grade B),Sortir Parsial (Grade B),71.69,21.95,6.35,71.69,BENAR
-WhatsApp Image 2026-10-04 at 13.05.21.jpeg,Sortir Parsial (Grade B),Sortir Parsial (Grade B),67.28,32.5,0.22,67.28,BENAR
-WhatsApp Image 2026-10-04 at 13.05.22 (1).jpeg,Sortir Parsial (Grade B),Sortir Parsial (Grade B),87.33,11.92,0.75,87.33,BENAR
-WhatsApp Image 2026-10-04 at 13.05.22.jpeg,Sortir Parsial (Grade B),Afkir Total (Grade C),90.55,90.55,0.25,9.2,SALAH
-WhatsApp Image 2026-10-04 at 13.05.23 (1).jpeg,Sortir Parsial (Grade B),Sortir Parsial (Grade B),81.13,14.27,4.6,81.13,BENAR
-WhatsApp Image 2026-10-04 at 13.05.23.jpeg,Sortir Parsial (Grade B),Afkir Total (Grade C),91.73,91.73,0.66,7.6,SALAH
+WhatsApp Image 2026-10-04 at 13.08.06.jpeg,Afkir Total (Grade C),Afkir Total (Grade C),99.14,99.14,0.85,0.01,BENAR
+WhatsApp Image 2026-10-04 at 13.08.07.jpeg,Afkir Total (Grade C),Afkir Total (Grade C),87.13,87.13,0.32,12.55,BENAR
+WhatsApp Image 2026-10-04 at 13.08.09.jpeg,Afkir Total (Grade C),Sortir Parsial (Grade B),95.1,4.89,0.01,95.1,SALAH
+WhatsApp Image 2026-10-04 at 13.08.10.jpeg,Afkir Total (Grade C),Afkir Total (Grade C),67.69,67.69,1.61,30.7,BENAR
+WhatsApp Image 2026-10-04 at 13.08.11 - Copy.jpeg,Afkir Total (Grade C),Afkir Total (Grade C),62.7,62.7,13.1,24.2,BENAR
+WhatsApp Image 2026-10-04 at 13.08.12.jpeg,Afkir Total (Grade C),Afkir Total (Grade C),91.57,91.57,0.13,8.29,BENAR
+WhatsApp Image 2026-10-04 at 13.08.30.jpeg,Afkir Total (Grade C),Afkir Total (Grade C),54.27,54.27,8.38,37.35,BENAR
+WhatsApp Image 2026-10-04 at 13.08.34.jpeg,Afkir Total (Grade C),Afkir Total (Grade C),89.78,89.78,0.02,10.2,BENAR
+WhatsApp Image 2026-10-04 at 13.09.33 (1).jpeg,Afkir Total (Grade C),Afkir Total (Grade C),99.9,99.9,0.0,0.1,BENAR
+WhatsApp Image 2026-10-04 at 13.09.33.jpeg,Afkir Total (Grade C),Afkir Total (Grade C),89.1,89.1,10.77,0.13,BENAR
+WhatsApp Image 2026-10-04 at 13.06.27.jpeg,Siap Rajang (Grade A),Siap Rajang (Grade A),96.45,0.32,96.45,3.23,BENAR
+WhatsApp Image 2026-10-04 at 13.06.28.jpeg,Siap Rajang (Grade A),Siap Rajang (Grade A),71.74,8.97,71.74,19.29,BENAR
+WhatsApp Image 2026-10-04 at 13.06.30.jpeg,Siap Rajang (Grade A),Siap Rajang (Grade A),99.44,0.26,99.44,0.3,BENAR
+WhatsApp Image 2026-10-04 at 13.06.31.jpeg,Siap Rajang (Grade A),Siap Rajang (Grade A),98.56,0.17,98.56,1.27,BENAR
+WhatsApp Image 2026-10-04 at 13.06.34 (1).jpeg,Siap Rajang (Grade A),Siap Rajang (Grade A),86.77,0.64,86.77,12.59,BENAR
+WhatsApp Image 2026-10-04 at 13.06.34.jpeg,Siap Rajang (Grade A),Siap Rajang (Grade A),99.76,0.06,99.76,0.18,BENAR
+WhatsApp Image 2026-10-04 at 13.06.35 (1).jpeg,Siap Rajang (Grade A),Siap Rajang (Grade A),62.76,1.32,62.76,35.92,BENAR
+WhatsApp Image 2026-10-04 at 13.06.35.jpeg,Siap Rajang (Grade A),Siap Rajang (Grade A),90.26,0.31,90.26,9.43,BENAR
+WhatsApp Image 2026-10-04 at 13.06.36.jpeg,Siap Rajang (Grade A),Siap Rajang (Grade A),91.51,7.8,91.51,0.69,BENAR
+WhatsApp Image 2026-10-04 at 13.07.31.jpeg,Siap Rajang (Grade A),Siap Rajang (Grade A),95.89,0.53,95.89,3.58,BENAR
+WhatsApp Image 2026-10-04 at 13.05.17 (1).jpeg,Sortir Parsial (Grade B),Sortir Parsial (Grade B),93.16,5.04,1.8,93.16,BENAR
+WhatsApp Image 2026-10-04 at 13.05.17.jpeg,Sortir Parsial (Grade B),Sortir Parsial (Grade B),99.45,0.48,0.07,99.45,BENAR
+WhatsApp Image 2026-10-04 at 13.05.19 (1).jpeg,Sortir Parsial (Grade B),Afkir Total (Grade C),99.99,99.99,0.0,0.01,SALAH
+WhatsApp Image 2026-10-04 at 13.05.19 (2).jpeg,Sortir Parsial (Grade B),Sortir Parsial (Grade B),76.67,23.11,0.22,76.67,BENAR
+WhatsApp Image 2026-10-04 at 13.05.19.jpeg,Sortir Parsial (Grade B),Sortir Parsial (Grade B),72.08,20.22,7.7,72.08,BENAR
+WhatsApp Image 2026-10-04 at 13.05.21.jpeg,Sortir Parsial (Grade B),Afkir Total (Grade C),65.98,65.98,0.43,33.59,SALAH
+WhatsApp Image 2026-10-04 at 13.05.22 (1).jpeg,Sortir Parsial (Grade B),Sortir Parsial (Grade B),99.48,0.47,0.06,99.48,BENAR
+WhatsApp Image 2026-10-04 at 13.05.22.jpeg,Sortir Parsial (Grade B),Afkir Total (Grade C),98.28,98.28,0.2,1.52,SALAH
+WhatsApp Image 2026-10-04 at 13.05.23 (1).jpeg,Sortir Parsial (Grade B),Sortir Parsial (Grade B),92.14,5.61,2.25,92.14,BENAR
+WhatsApp Image 2026-10-04 at 13.05.23.jpeg,Sortir Parsial (Grade B),Afkir Total (Grade C),88.4,88.4,0.62,10.99,SALAH

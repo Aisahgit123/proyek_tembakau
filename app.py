@@ -156,10 +156,15 @@ def predict():
         if not cv2.imwrite(path_simpan_seg, hasil_segmentasi):
             raise OSError(f"Gagal menyimpan hasil segmentasi: {path_simpan_seg}")
 
-        input_tensor = tf.convert_to_tensor(np.expand_dims(citra_rgb, axis=0))
-        
+        model_images = [
+            citra_rgb,
+            np.flip(citra_rgb, axis=1),
+            np.flip(citra_rgb, axis=0),
+            np.flip(np.flip(citra_rgb, axis=1), axis=0),
+        ]
+        input_tensor = tf.convert_to_tensor(np.stack(model_images))
         prediksi_output = MODEL(input_tensor, training=False)
-        prediksi_prob = prediksi_output.numpy()[0]
+        prediksi_prob = prediksi_output.numpy().mean(axis=0)
 
         prob_afkir = float(prediksi_prob[0]) * 100.0
         prob_siap = float(prediksi_prob[1]) * 100.0
