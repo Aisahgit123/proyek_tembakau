@@ -15,6 +15,7 @@ from vision import (
 )
 
 app = Flask(__name__, template_folder="templates", static_folder="static")
+app.config["TEMPLATES_AUTO_RELOAD"] = True
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 MODEL_DIR = os.path.join(BASE_DIR, "model")
@@ -90,11 +91,23 @@ def init_database():
                     grade VARCHAR(10) NOT NULL,
                     confidence FLOAT NOT NULL,
                     defect_percentage FLOAT NOT NULL,
+                    prob_grade_a FLOAT NULL,
+                    prob_grade_b FLOAT NULL,
+                    prob_grade_c FLOAT NULL,
                     recommendation TEXT NOT NULL,
                     action_step TEXT NOT NULL,
                     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
                 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4
             """)
+            for column in ("prob_grade_a", "prob_grade_b", "prob_grade_c"):
+                cursor.execute(
+                    "SHOW COLUMNS FROM inspection_history LIKE %s",
+                    (column,),
+                )
+                if cursor.fetchone() is None:
+                    cursor.execute(
+                        f"ALTER TABLE inspection_history ADD COLUMN {column} FLOAT NULL"
+                    )
         print("-> [SUKSES] Terhubung ke MySQL XAMPP; tabel inspection_history siap.")
     finally:
         conn.close()
@@ -233,9 +246,21 @@ def predict():
                 with conn.cursor() as cursor:
                     cursor.execute("""
                         INSERT INTO inspection_history
-                            (filename, grade, confidence, defect_percentage, recommendation, action_step)
-                        VALUES (%s, %s, %s, %s, %s, %s)
-                    """, (nama_bersih, huruf, confidence, persentase_cacat, tindakan, penanganan))
+                            (filename, grade, confidence, defect_percentage,
+                             prob_grade_a, prob_grade_b, prob_grade_c,
+                             recommendation, action_step)
+                        VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s)
+                    """, (
+                        nama_bersih,
+                        huruf,
+                        confidence,
+                        persentase_cacat,
+                        round(prob_grade["A"], 1),
+                        round(prob_grade["B"], 1),
+                        round(prob_grade["C"], 1),
+                        tindakan,
+                        penanganan,
+                    ))
             finally:
                 conn.close()
         except pymysql.MySQLError as e_db:
@@ -295,6 +320,9 @@ def get_history():
                 "grade": r["grade"],
                 "confidence": r["confidence"],
                 "defect_percentage": r["defect_percentage"],
+                "prob_grade_a": r["prob_grade_a"],
+                "prob_grade_b": r["prob_grade_b"],
+                "prob_grade_c": r["prob_grade_c"],
                 "recommendation": r["recommendation"],
                 "created_at": r["created_at"]
             })
