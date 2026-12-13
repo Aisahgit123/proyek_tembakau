@@ -1,0 +1,34 @@
+======================================================================
+LAPORAN EVALUASI MODEL PADA DATA TEST (BAB 4 SKRIPSI)
+Waktu Pengujian : 07-12-2026 15:01:38
+Model Evaluasi  : MobileNetV2 Transfer Learning
+======================================================================
+
+Total Sampel Uji     : 30 Citra
+Tebakan Benar        : 25 Citra
+Tebakan Salah        : 5 Citra
+Akurasi Rata-Rata    : 83.33%
+
+TABEL CONFUSION MATRIX (3x3):
+[[9, 0, 1],
+ [0, 10, 0],
+ [4, 0, 6]]
+
+CLASSIFICATION REPORT:
+                          precision    recall  f1-score   support
+
+   Afkir Total (Grade C)     0.6923    0.9000    0.7826        10
+   Siap Rajang (Grade A)     1.0000    1.0000    1.0000        10
+Sortir Parsial (Grade B)     0.8571    0.6000    0.7059        10
+
+                accuracy                         0.8333        30
+               macro avg     0.8498    0.8333    0.8295        30
+            weighted avg     0.8498    0.8333    0.8295        30
+
+
+DAFTAR CITRA YANG SALAH KLASIFIKASI:
+1. Berkas: WhatsApp Image 2026-10-04 at 13.08.09.jpeg | Asli: Afkir Total (Grade C) -> Prediksi: Sortir Parsial (Grade B) (95.1%)
+2. Berkas: WhatsApp Image 2026-10-04 at 13.05.19 (1).jpeg | Asli: Sortir Parsial (Grade B) -> Prediksi: Afkir Total (Grade C) (99.99%)
+3. Berkas: WhatsApp Image 2026-10-04 at 13.05.21.jpeg | Asli: Sortir Parsial (Grade B) -> Prediksi: Afkir Total (Grade C) (65.98%)
+4. Berkas: WhatsApp Image 2026-10-04 at 13.05.22.jpeg | Asli: Sortir Parsial (Grade B) -> Prediksi: Afkir Total (Grade C) (98.28%)
+5. Berkas: WhatsApp Image 2026-10-04 at 13.05.23.jpeg | Asli: Sortir Parsial (Grade B) -> Prediksi: Afkir Total (Grade C) (88.4%)

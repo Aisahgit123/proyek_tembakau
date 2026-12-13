@@ -7,20 +7,27 @@ from werkzeug.utils import secure_filename
 import tensorflow as tf
 import pymysql
 
-from database import get_database_connection, print_mysql_startup_warning
-from vision import (
+PROJECT_ROOT = os.path.dirname(os.path.abspath(__file__))
+BACKEND_DIR = os.path.join(PROJECT_ROOT, "backend")
+
+from backend.database import get_database_connection, print_mysql_startup_warning
+from backend.vision import (
     hitung_persentase_cokelat,
     make_transparent_leaf_preview,
     prepare_leaf_sample,
 )
 
-app = Flask(__name__, template_folder="templates", static_folder="static")
-app.config["TEMPLATES_AUTO_RELOAD"] = True
+MODEL_DIR = os.path.join(BACKEND_DIR, "model")
+STATIC_DIR = os.path.join(BACKEND_DIR, "static")
+UPLOAD_DIR = os.path.join(STATIC_DIR, "uploads")
+SEGMENTED_DIR = os.path.join(STATIC_DIR, "segmented")
 
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-MODEL_DIR = os.path.join(BASE_DIR, "model")
-UPLOAD_DIR = os.path.join(BASE_DIR, "static", "uploads")
-SEGMENTED_DIR = os.path.join(BASE_DIR, "static", "segmented")
+app = Flask(
+    __name__,
+    template_folder=os.path.join(PROJECT_ROOT, "frontend"),
+    static_folder=STATIC_DIR,
+)
+app.config["TEMPLATES_AUTO_RELOAD"] = True
 
 os.makedirs(UPLOAD_DIR, exist_ok=True)
 os.makedirs(SEGMENTED_DIR, exist_ok=True)
@@ -41,7 +48,7 @@ def muat_model_ai():
     # Kumpulkan semua kemungkinan lokasi file model di laptop Aisah
     daftar_kemungkinan = [
         os.path.join(MODEL_DIR, "mobilenet_tembakau.keras"),
-        os.path.join(BASE_DIR, "mobilenet_tembakau.keras"),
+        os.path.join(PROJECT_ROOT, "mobilenet_tembakau.keras"),
     ]
 
     print("=" * 65)
@@ -128,8 +135,8 @@ def predict():
         MODEL = muat_model_ai()
         if MODEL is None:
             return jsonify({
-                "status": "error",
-                "message": "Model AI belum siap di memori! Pastikan berkas 'mobilenet_tembakau.keras' ada di folder 'model/'."
+            "status": "error",
+            "message": "Model AI belum siap di memori! Pastikan berkas 'mobilenet_tembakau.keras' ada di folder 'backend/model/'."
             }), 500
 
     try:
